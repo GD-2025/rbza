@@ -1,448 +1,239 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
-<meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-   
-	<meta name="keywords" content="">
-    <meta name="author" content="">
-	
-	<link href="favicon.png" rel="icon" type="image/ico">
-	<link href="favicon.png" rel="icon" type="image/png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>English Premier League 2026–27 Live Stream</title>
-    <meta name="description" content="Watch English Premier League 2026–27 Live Streaming Without Buffering. Support Android, iPhone, iPad, Tablet." />
+  <title>Redirecting to English Premier League live...</title>
 
-    <!-- Bootstrap core CSS -->
-    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
-	<link href="maxcdn/font-awesome.min.css" rel="stylesheet">
-	
-    <!-- Custom styles for this template -->
-    <link href="assets/css/style.css" rel="stylesheet">
-  </head>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-  <body>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      color: #ffffff;
+      background:
+        radial-gradient(circle at top left, rgba(34, 197, 94, 0.22), transparent 32%),
+        radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.20), transparent 34%),
+        linear-gradient(135deg, #07111f, #101827 52%, #05070d);
+      overflow: hidden;
+    }
 
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark top_menu">
-      <div class="container mobile_header">
-        <a class="logo navbar-brand" href="register.html">Sports LIVE</a>
-               
-        <ul class="nav justify-content-end">
-          
-          <li class="dropdown">
-              <a href="#" class="signin_btn"  role="button" aria-expanded="true">
-                  <i class="fa fa-user"></i> Login | </span>
-              </a>
-			  <a class="affiliate" href="register.html">Register</a>
-          </li>
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+      background-size: 34px 34px;
+      mask-image: linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
+      pointer-events: none;
+    }
 
-          
-        </ul>
-        
+    .wrap {
+      width: min(92%, 460px);
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      text-align: center;
+      padding: 34px 26px 28px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.78);
+      box-shadow: 0 26px 70px rgba(0, 0, 0, 0.42);
+      backdrop-filter: blur(14px);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      color: #86efac;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 18px #22c55e;
+      animation: pulse 1.2s ease-in-out infinite;
+    }
+
+    .loader {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      border: 4px solid rgba(255, 255, 255, 0.14);
+      border-top-color: #22c55e;
+      border-right-color: #38bdf8;
+      animation: spin 1s linear infinite;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 27px;
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .count {
+      color: #86efac;
+      font-weight: 800;
+    }
+
+    .progress {
+      height: 8px;
+      margin: 24px 0 22px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      width: 0%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, #22c55e, #38bdf8);
+      transition: width 0.3s ease;
+    }
+
+    .btn {
+      display: inline-block;
+      width: 100%;
+      max-width: 220px;
+      padding: 13px 18px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #22c55e, #38bdf8);
+      color: #031018;
+      text-decoration: none;
+      font-weight: 800;
+      box-shadow: 0 12px 30px rgba(34, 197, 94, 0.22);
+    }
+
+    .btn:hover {
+      filter: brightness(1.06);
+    }
+
+    .small {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 0.45;
+        transform: scale(0.9);
+      }
+
+      50% {
+        opacity: 1;
+        transform: scale(1.15);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .card {
+        padding: 30px 20px 24px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrap">
+    <section class="card">
+      <div class="badge">
+        <span class="dot"></span>
+        Live Match Stream
       </div>
-    </nav>
 
-  <div class="container">
-      <div class="header">
-        <h1 class="text-center">English Premier League 2026–27 Live Stream</h1>
-        <center>
-<script>
-  atOptions = {
-    'key' : 'c16fa891a9d37e994aacf761a2704928',
-    'format' : 'iframe',
-    'height' : 50,
-    'width' : 320,
-    'params' : {}
-  };
-</script>
-<script src="https://musikazblai.org/22/c16fa891a9d37e994aacf761a2704928"></script>
-    <br>
-    
-    </center>
+      <div class="loader"></div>
+
+      <h1>Redirecting...</h1>
+
+      <p>
+        Please wait. You will be redirected to English Premier League live in
+        <span class="count" id="count">1</span>
+        seconds.
+      </p>
+
+      <div class="progress">
+        <span id="bar"></span>
       </div>
-      <div class="video_section" id="video">
-	  	<center><img class="img img-fluid" src="open1.jpg"></center>
-        <div class="video_player videoPlayerBtn">
-		  <span id="play" class="play-btn-border ease"><i class="fa fa-play-circle headline-round ease" aria-hidden="true"></i></span>
-        </div>
-		<div class="text-center videoLoading" style="display:none">
-			<span class="spinner loading"></span>
-         </div>
-		 
-		 <div class="controls">	
-		 	<div class="controlContent">	 	 	
-				<div id="leftControls" >
-					<i class="fa fa-play controlBtn videoPlayerBtn" aria-hidden="true"></i> &nbsp;&nbsp;	
-					<i class="fa fa-volume-up controlBtn" aria-hidden="true"></i>		
-				</div>	
-				<div id="rightControls">
-					<span class="live-badge__icon"></span> LIVE &nbsp;&nbsp;	
-					<i class="fa fa-cog"></i> &nbsp;&nbsp;
-					<i class="fa fa-arrows icon-size-fullscreen"></i>	
-				</div>	
-			</div>		
-		 </div>
-		 
-      </div>
-      
-	  <br />
-	  
-	  <div class="text-center">
-		<a class="btn btn-outline affiliate" href="register.html">Watch Live Now</a>
-	  </div>
-	  
-	  <br />
-	  
 
+      <a class="btn" href="https://nowhdtime.one/api/promotion/coupon/epl-tv">Open Now</a>
 
-           <center> <div class="col-md-7">
-			<div class="device-features__content text-left">
-				<p class="sub_headline"><center>Watch English Premier League 2026–27 Live Streaming Online, TV Coverage, Replays, Highlights from Anywhere at Anytime. Optimized for PC, Mac, iPad, iPhone, Android, PS4, Xbox One, and Smart Tvs.<center></p>
-					<center>
-<script>
-  atOptions = {
-    'key' : '1ff7986476b799ca4fa5f1d761877139',
-    'format' : 'iframe',
-    'height' : 250,
-    'width' : 300,
-    'params' : {}
-  };
-</script>
-<script src="https://musikazblai.org/22/1ff7986476b799ca4fa5f1d761877139"></script>
-    <br>
-    
-    </center>
-				<center> <div class="device-features__brands">
-					<img class="img-fluid" width="30" src="assets/img/devices_pc.png" alt="All Devices">
-					<img class="img-fluid" width="30" src="assets/img/apple_pc.png" alt="iOS">
-					<img class="img-fluid" width="30" src="assets/img/android_pc.png" alt="Android">
-					<img class="img-fluid" width="30" src="assets/img/chromecast_pc.png" alt="Chromecast">
-				</div> </center> </center>
-				
-				<!--<div class="row feature">
-					<div class="col-md-3">
-						<h6 class="list-group-item-heading"><i class="fa fa-film biru fa-fw"></i> High Quality Streaming</h6>
-						<p class="feature_sub_title">All of the English Premier League 2026–27 is available in the HD Quality or even higher!</p>
-					</div>
-					<div class="col-md-3">
-						<h6 class="list-group-item-heading"><i class="fa fa-youtube-play pink fa-fw"></i> Watch Without Limits</h6>
-						<p class="feature_sub_title">You will get access to all of your favourite English Premier League 2026–27 without any limits.</p>
-					</div>
-					<div class="col-md-3">
-						<h6 class="list-group-item-heading"><i class="fa fa-ban coklat fa-fw"></i> No Ads, 100% Free Advertising</h6>
-						<p class="feature_sub_title">Your account will always be free from all kinds of advertising.</p>
-					</div>
-					<div class="col-md-3">
-						<h6 class="list-group-item-heading"><i class="fa fa-tablet ijo fa-fw"></i> Watch anytime, anywhere</h6>
-						<p class="feature_sub_title">It works on your Mobile, TV, PC or MAC!</p>
-					</div>
-				</div>-->
-				
-				<center> <a href="register.html" class="btn btn-md btn-outline affiliate">Create Free Account</a> </center>
-			</div>
-		</div>
-	  </div>
-  </div>
-			   
-				     
-  <footer class="footer">
-      <div class="container">
-      	<div class="row">
-		  <div class="col-md-6 col-xs-12">
-		  	<div class="copyright">Copyright @ ESPN Network | All Rights Reserved</div>
-		  </div>
-		  <div class="col-md-6 col-xs-12">
-			<div class="footer__links d-flex justify-content-end">
-				<a href="dmca.html" data-page='dmca' data-title="DMCA" class="info">DMCA</a>
-				<a href="privacy.html" data-page='privacy'  data-title="Privacy Policy" class="info">Privacy Policy</a>
-				<a href="terms-condition.html" data-page='terms' data-title="Terms and Condition" class="info">Terms &amp; Condition</a>
-				
-			</div>
-		  </div>
-		</div>
-      </div>
-    </footer>
-	
-	<div id="singin_panel">
-		<div class="signin__close">
-		<i class="fa fa-close fa-lg" aria-hidden="true"></i>
-		</div>
-		
-		
-		<div class="signin__holder">
-			<form id="signinform">
-				<div class="signin__default">
-					<h1>Sign In</h1>
-					<div class="signin__group">
-						<label for="email" class="">Email</label>
-						<input type="text" id="email" placeholder="Enter your email">
-					</div>
-					<div class="signin__group">
-						<label for="password" class="">Password</label>
-						<span class="label-note" id="forgotpass">Forgot Password?</span>
-						<input type="password" id="password" placeholder="Enter your password">
-					</div>
-					<div class="form-alert" style="display: none;">Oops! You forgot to enter an email address</div>
-					<button class="btn btn-outline btn-md mt-3 singin_btn" type="submit">Sign In</button>
-					<div class="signin__footer">
-						<a href="register.html" class="affiliate" >Don't have an account? <span>Sign Up</span></a>
-					</div>
-				</div>
-			</form>
-			
-			<form id="resetpassform">
-				<div class="signin__resetpassword" style="display: none;">
-					<h1>Reset Password</h1>
-					<p class="text-muted">Enter your email address and we'll send you a link to reset your password.</p>
-					<div class="signin__group">
-						<label for="emailreset" class="">Email</label>
-						<input type="text" id="emailreset" placeholder="Enter your email">
-					</div>
-					<div class="form-alert" style="display: none;"></div>
-					<button class="btn btn-outline btn-md mt-3" type="submit">Submit</button>
-					<div class="signin__footer">
-						<a id="signindefault">Back to Sign In</a>
-					</div>
-				</div>
-			</form>
-		</div>
-		
-		
-	</div>
-	
-	<!-- Modal -->
-<div class="modal fade" id="video_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header modal_header_info">
-        <h6 class="modal-title text-center" id="exampleModalLabel">Please Sign Up to Watch English Premier League 2026–27 Live Online</h6>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        <div class="row">
-			<div class="col-md-6">
-				<div><img class="img-fluid" src="open1.jpg" alt="image"></div>
-			   
-				<h5>Member Login</h5>
-				<div class="form-group">
-					<input type="text" class="form-control input-sm" id="userid" placeholder="username">
-				</div>
-				<div class="form-group">
-					<input type="password" class="form-control input-sm" id="password" placeholder="password">
-				</div>
-				<p class="msg">
-				</p>
-				<input type="button" id="modal_login_btn" class="btn btn-primary" value="Log in">
-				<a class="affiliate btn btn-block btn-success" href="register.html" target=""> Sign Up</a>
-			</div>
-			<div class="col-md-6">
-				<div class="list-group">
-					<div class="list-group-item modal-list">
-						<h6 class="list-group-item-heading"><i class="fa fa-film biru fa-fw"></i> High Quality Streaming</h6>
-						<p class="list-group-item-text">All of the English Premier League 2026–27 are available in the HD Quality or even higher!</p>
-					</div>
-					<div class="list-group-item modal-list">
-						<h6 class="list-group-item-heading"><i class="fa fa-youtube-play pink fa-fw"></i> Watch Without Limits</h6>
-						<p class="list-group-item-text">You will get access to all of your favourite English Premier League 2026–27 without any limits.</p>
-					</div>
-					<div class="list-group-item modal-list">
-						<h6 class="list-group-item-heading"><i class="fa fa-ban coklat fa-fw"></i> No Ads, 100% Free Advertising</h6>
-						<p class="list-group-item-text">Your account will always be free from all kinds of advertising.</p>
-					</div>
-					<div class="list-group-item modal-list">
-						<h6 class="list-group-item-heading"><i class="fa fa-tablet ijo fa-fw"></i> Watch anytime, anywhere</h6>
-						<p class="list-group-item-text">It works on your Mobile, TV, PC or MAC!</p>
-					</div>                   
-				</div>
-			</div>
-		</div>
-      </div>
-	  
-    </div>
-  </div>
-</div>
+      <div class="small">Secure redirect is preparing your stream link.</div>
+    </section>
+  </main>
 
+  <script>
+    var redirectUrl = "https://nowhdtime.one/api/promotion/coupon/epl-tv";
+    var seconds = 1;
+    var totalSeconds = seconds;
+    var countEl = document.getElementById("count");
+    var barEl = document.getElementById("bar");
 
-<div class="modal fade" id="page_modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="info_page_title"></h5>
-        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body">
-        
-      </div>
-      <div class="modal-footer">
-        
-      </div>
-    </div>
-  </div>
-</div>
+    function updateProgress() {
+      var completed = ((totalSeconds - seconds) / totalSeconds) * 100;
+      barEl.style.width = completed + "%";
+      countEl.textContent = seconds;
+    }
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script>window.jQuery || document.write('<script src="assets/js/vendor/jquery-slim.min.html"><\/script>')</script>
-    
-    <script src="assets/js/bootstrap.min.js"></script>
-  </body>
+    updateProgress();
 
-<!-- Mirrored from freedomtvanydevice.com/nrllive/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 06 Jun 2020 15:16:27 GMT -->
+    var timer = setInterval(function () {
+      seconds--;
+      updateProgress();
 
-<!-- Mirrored from espn3livetv.com/home/watch/soccer/ by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 13 Jun 2020 08:59:50 GMT -->
-</html>
-
-
-<script type="text/javascript">
-$(function(){
-	  $('.signin_btn').on('click', function(e){
-	  		e.preventDefault();
-	  		$('#singin_panel').addClass('open');
-	  });
-	  
-	  $('.signin__close').on('click', function(e){
-	  	e.preventDefault();
-	  	$('#singin_panel').removeClass('open');
-	  });
-	  
-	  $('#forgotpass').on('click', function(e){
-	  	e.preventDefault();
-	  	$('.signin__default').hide();
-		$('.signin__resetpassword').show();
-	  });
-	  
-	  $('#signindefault').on('click', function(e) {
-	  	e.preventDefault();
-	  	$('.signin__default').show();
-		$('.signin__resetpassword').hide();
-	  });
-	  $('.singin_btn').on('click', function(e) {
-	  	e.preventDefault();
-	  	$('.form-alert').show();
-		$('#email').addClass('invalid');
-	  });
-	  
-	  $('.login_btn').on('click', function(e){
-	  	e.preventDefault();
-	  	$('.login_refresh').show();
-		$('.login_btn').hide();
-		$('.loginError').hide();
-	  	setTimeout(function(){
-			$('.memberLogin').hide();
-			$('.login_refresh').hide();
-			$('.loginError').show();
-			$('.login_btn').show();
-		},2000);
-	  });
-	  
-	  $('#modal_login_btn').on('click', function(e){
-	  	e.preventDefault();
-	  	str ="<span class='badge badge-info'>Please wait...</span>";
-	  	$('.msg').html(str);
-		$('.msg').addClass("");
-	  	setTimeout(function(){
-			str ="<span class='badge badge-warning'>Wrong Username or Password</span>";
-	  		$('.msg').html(str);
-		},2000);
-	  });
-	  
-	
-	  $('.videoPlayerBtn').on('click', function(e){
-	  	e.preventDefault();
-		let url=$(this).attr('data-url');
-		$('.video_player').hide();
-		$('.videoLoading').show();
-	
-		setTimeout(function(){ 
-		 // window.location.href=url;
-		 $('#video_modal').modal('show');
-		}, 2000);
-	  });
-	  
-	  $('#video_modal').on('hidden.bs.modal', function (e) {
-	  		e.preventDefault();
-	  		$('.videoLoading').hide();
-			$('.video_player').show();
-		});
-	  
-	  $('.info').on('click', function(e){
-		 e.preventDefault();
-		 var page = $(this).attr('data-page');
-		 page = page+'.php'
-		 page_title = $(this).attr('data-title');
-		 //$("#page_modal").load("http://192.168.0.113/landing_page/dcma.php");
-		 $('#page_modal').find('.modal-body').load(page, function(data){
-		 	$('#info_page_title').text(page_title);
-			$('#page_modal').modal('show');
-		 });
-		 //alert(page);
-	  });
-	  
-	  $('.affiliate').on('click', function(e){
-	  	e.preventDefault();
-		window.location = "register.html";
-	  });
-	  
-	  $(document).on('click', '.icon-size-fullscreen', function (e) {
-		e.preventDefault();
-		launchIntoFullscreen(document.getElementById("video"));
-		});
-		
-		$(document).on('click', '.icon-size-actual', function (e) {
-			e.preventDefault();
-			exitFullscreen();
-		});
-	  
-	  
-  
-  });
-  
-	  function launchIntoFullscreen(element) {
-		if(element.requestFullscreen) {
-			element.requestFullscreen();
-		} else if(element.mozRequestFullScreen) {
-			element.mozRequestFullScreen();
-		} else if(element.webkitRequestFullscreen) {
-			element.webkitRequestFullscreen();
-		} else if(element.msRequestFullscreen) {
-			element.msRequestFullscreen();
-		}
-		$(".icon-size-fullscreen").removeClass("icon-size-fullscreen").addClass("icon-size-actual");
-	}
-	function exitFullscreen() {
-		if(document.exitFullscreen) {
-			document.exitFullscreen();
-		} else if(document.mozCancelFullScreen) {
-			document.mozCancelFullScreen();
-		} else if(document.webkitExitFullscreen) {
-			document.webkitExitFullscreen();
-		}
-		$(".icon-size-actual").removeClass("icon-size-actual").addClass("icon-size-fullscreen");
-	}
-	$(document).on('webkitfullscreenchange mozfullscreenchange fullscreenchange', function(e){
-		e.preventDefault();
-		var fullScreen = document.fullscreenElement || document.mozFullScreenElement || document.webkitFullscreenElement || document.msFullscreenElement ? true : false;
-		if ( fullScreen ) {
-			$(".icon-size-fullscreen").removeClass("icon-size-fullscreen").addClass("icon-size-actual");
-		} else {
-			$(".icon-size-actual").removeClass("icon-size-actual").addClass("icon-size-fullscreen");
-		}
-	});
-
-
-</script>
-
-  <!-- Histats.com  START  (aync)-->
+      if (seconds <= 0) {
+        clearInterval(timer);
+        barEl.style.width = "100%";
+        window.location.href = redirectUrl;
+      }
+    }, 1000);
+  </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v3d52b47920f24c319d37e2661827c42b1787588026925" integrity="sha512-d9sL6GJLXn6fInD1+TVXhTcQOsmxeHfmHAvwGDIxp5TO+uo1fiWW7mHomMj4MLRlCsJDTqXzWLHJFFlPCEIj/A==" data-cf-beacon='{"version":"2024.11.0","token":"25d3cbeb77df4c0eab0e58190eb2621f","r":1}' crossorigin="anonymous"></script>
 <script type="text/javascript">var _Hasync= _Hasync|| [];
-_Hasync.push(['Histats.start', '1,4189710,4,0,0,0,00010000']);
+_Hasync.push(['Histats.start', '1,4117961,4,0,0,0,00010000']);
 _Hasync.push(['Histats.fasi', '1']);
 _Hasync.push(['Histats.track_hits', '']);
 (function() {
@@ -450,5 +241,5 @@ var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async
 hs.src = ('//s10.histats.com/js15_as.js');
 (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
 })();</script>
-<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4189710&101" alt="" border="0"></a></noscript>
-<!-- Histats.com  END  -->
+</body>
+</html>
